@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Field Index — Malawi Career Openings</title>
+<meta name="description" content="A filtered feed of Malawi job openings in agriculture, economics, statistics, agribusiness and business administration, sourced from Job Search Malawi." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="cover">
+  <div class="cover__grain" aria-hidden="true"></div>
+  <div class="cover__inner">
+    <p class="cover__eyebrow">JOB SEARCH MALAWI — LIVE FEED</p>
+    <h1 class="cover__title">The Field Index</h1>
+    <p class="cover__sub">Openings in agriculture, economics, statistics, agribusiness &amp; business administration — pulled straight from jobsearchmalawi.com and sorted into their ledger.</p>
+    <div class="cover__meta" id="coverMeta">
+      <span class="cover__meta-item"><span class="dot"></span> connecting to source…</span>
+    </div>
+  </div>
+</header>
+
+<main class="ledger">
+
+  <section class="rail" aria-label="Filter by field">
+    <div class="rail__tabs" id="fieldTabs" role="tablist"></div>
+    <div class="rail__search">
+      <label for="searchInput" class="rail__search-label">Search within results</label>
+      <input id="searchInput" type="text" placeholder="e.g. Lilongwe, NGO, officer…" autocomplete="off" />
+    </div>
+  </section>
+
+  <section class="results">
+    <div class="results__head">
+      <h2 id="resultsTitle">All matching fields</h2>
+      <span id="resultsCount" class="results__count">—</span>
+    </div>
+
+    <div id="statusBox" class="status" hidden></div>
+
+    <ol id="jobList" class="jobs" aria-live="polite"></ol>
+
+    <div id="loadMoreWrap" class="load-more-wrap" hidden>
+      <button id="loadMoreBtn" class="load-more-btn" type="button">Scan more pages</button>
+      <p class="load-more-hint">Results are matched by keyword across title &amp; summary text, not the site's own category tags — scanning more pages finds more matches.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>Not affiliated with Job Search Malawi. Job data belongs to the original site &amp; employers — this tool only indexes public listings and links back to the source for each application.</p>
+  <p><a href="https://jobsearchmalawi.com/" target="_blank" rel="noopener">Visit jobsearchmalawi.com ↗</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
